@@ -1,0 +1,50 @@
+內政部 2026 年版全臺灣 20 公尺網格數值地形模型（DTM）：原始檔
+Official heights of Taiwan, 20 m grid, edition 2026: original files
+
+顯名聲明／Attribution
+  內政部，2026，2026年版全臺灣20公尺網格數值地形模型DTM資料。此開放資料依政府資料開放授權條款（Open Government Data License）
+  進行公眾釋出，使用者於遵守本條款各項規定之前提下，得利用之。政府資料開放授權條款：https://data.gov.tw/license
+
+  Ministry of the Interior, Taiwan (R.O.C.), 2026, 2026年版全臺灣20公尺網格數值地形模型DTM資料. The Open Data is made
+  available to the public under the Open Government Data License, User can make use of it when complying to the condition
+  and obligation of its terms. Open Government Data License: https://data.gov.tw/license
+
+任何人再使用這些檔案或由它們做出的東西，都必須附上這段聲明；沒有附上，視為自始未取得授權（第三條第二項）。
+Whoever uses these files, or anything made from them, must show this statement; without it the licence counts as never given.
+
+授權全文／Licence text: LICENSES/OGDL-Taiwan-1.0.txt
+來源／Source: https://data.gov.tw/dataset/178729 （提供機關：內政部地政司；上架 2026-09-30）
+下載／Downloaded: taipei, new-taipei, keelung, schema_hdr, list 2026-12-22；taoyuan, yilan, hualien, taitung 2026-12-23
+內容沒有修改，只換了檔名／The files are unchanged; only their names are new:
+
+  檔名／file       原名／original name            圖幅／sheets  現在使用／used now
+  taipei.zip       分幅_臺北市20MDEM(2026).zip     64           64
+  new-taipei.zip   分幅_新北市20MDEM(2026).zip    383          383
+  keelung.zip      分幅_基隆市20MDEM(2026).zip    286           37
+  taoyuan.zip      分幅_桃園市20MDEM(2026).zip    222            0
+  yilan.zip        分幅_宜蘭縣20MDEM(2026).zip    373            0
+  hualien.zip      分幅_花蓮縣20MDEM(2026).zip    748            0
+  taitung.zip      分幅_臺東縣20MDEM(2026).zip    613            0
+  schema_hdr.zip   schema_hdr.zip                 檔頭欄位說明／meaning of the lines in the .hdr files
+  list.csv         發布單位的檔案清單，含原始下載網址／the publisher's list of all files with their addresses
+
+現在使用哪些圖幅／Which sheets are used now
+  松山機場周圍的地面（主專案的 scripts/build-land.mjs，2026-12-23 還沒有進入 main）只用前三個壓縮檔，取圖號前五碼為
+  96221 96222 96231 96232 97221 97223 97224 97232 97233 97234 的圖幅。同一幅會出現在不只一個壓縮檔，內容逐位元相同；
+  去掉重複後是 421 幅。依檔名排序，把「檔名、換行、內容」接在一起算 SHA-256：
+  ec36538f59b020c7c34168ab2821aacaeccdc3812786289106b1a0192b1e5c4d
+  The ground around Songshan uses only the first three archives and only the maps above: 421 different sheets, with the
+  checksum above. Taoyuan, Yilan, Hualien and Taitung are kept for later work; no script reads them yet.
+
+已知的問題／Known faults of the published files, left as they are
+  - keelung.zip 混有臺中市等地的 249 幅（圖號 95211 95214 95222 95223 96211 96214 96223），是發布單位放錯。壓縮檔保持
+    原樣，建置時依圖號略過。 keelung.zip also holds 249 sheets of Taichung and other places, put there by mistake.
+  - hualien.zip 有 144 個 .hdr 檔的中文已損壞，讀不出來；其他少數 .hdr 檔缺了個別的字。高程不受影響。
+    The Chinese text in 144 .hdr files of hualien.zip is damaged, and a few others lack single characters; the heights
+    are not affected.
+  - 發布單位沒有提供校驗值。SHA256SUMS 是收到檔案之後算的；每個壓縮檔都已完整讀過一次。
+    The publisher gives no checksums. Those in SHA256SUMS were computed from the files as received; every archive was read
+    completely once without an error.
+
+格式／Format: .grd 每行「E N H」，TWD97 二度分帶（中央經線 121 度）、TWVD2001 高程、間距 20 公尺；.hdr 為圖幅說明。
+僅供地形起伏展示，不可用於飛航。For showing the relief only, not for navigation.
