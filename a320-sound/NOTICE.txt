@@ -1,0 +1,39 @@
+FlightGear A320-family：另外五個聲音的原始檔
+FlightGear A320-family: originals of five more sounds
+
+Licence: GNU General Public License version 2 only, LICENSES/GPL-2.0-only.txt in this repository.
+https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+Exception: the recording button2.wav names CC0 as its own licence, LICENSES/CC0-1.0.txt.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+Copyright (c) 2025 Josh Davidson, Jonathan Redpath, merspieler, Matthew Maring, Thorsten Herrmann, Semir Gebran,
+and the respective upstream contributors.
+
+This program is free software; you can redistribute it and/or modify it under the terms of version 2 of the GNU General
+Public License as published by the Free Software Foundation.
+This program is distributed in the hope that it will be useful, but WITHOUT ANY WARRANTY; without even the implied
+warranty of MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+Origin
+  https://github.com/legoboyvdlp/A320-family , commit fec1ecba767c8fffd145337b27012e89c01e3ade
+  Packed by the Airplane-cockpit project on 2026-12-22, put here on 2026-12-23.
+
+File
+  flightgear-audio-source.tar.gz  Five unmodified WAV files, with the licence, the copyright notice and the revision of the
+                                  upstream project. They are not in flightgear-source.tar.gz, the archive in
+                                  public/assets/a320/ of https://github.com/waydefu/airplane-cockpit . Under
+                                  vendor/flightgear-a320/Sounds/: Cockpit/button2.wav, Cockpit/relay-battery.wav,
+                                  Hydraulic/airbus_ptu_on.wav, Hydraulic/yellowHydPump.wav, SASA/A320_flaplever.wav.
+                                  Compared with the upstream commit on 2026-12-23: no difference.
+
+Needed by a newer sound build of the main repository (scripts/build-audio.sh) that is not in its main branch yet, as of
+2026-12-23. The website does not use these five recordings before that.
+
+Authors and licences, as the files themselves say (the tags in the WAV files, read on 2026-12-23)
+  Cockpit/button2.wav          Amanda Santos. "Used under the CC0 license"
+  Cockpit/relay-battery.wav    Joshua Davidson (Octal450). "Edited by Jonathan Redpath"
+  Hydraulic/airbus_ptu_on.wav  Jonathan Redpath. "EZY A319 PTU"
+  Hydraulic/yellowHydPump.wav  J Redpath. "GNU GPL 2.0"
+  SASA/A320_flaplever.wav      no tag; it can only be traced to the upstream project as a whole.
+Where a tag names no licence, the licence of the upstream project applies. The upstream project gives no address for the
+original of button2.wav, so its CC0 statement could be read in the file only, not at its first source.
