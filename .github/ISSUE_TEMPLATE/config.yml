@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 私下回報安全問題或個人資料
+    url: https://github.com/waydefu/airplane-cockpit-sources/security/advisories/new
+    about: 不要開公開 issue。
+  - name: 網站或駕駛艙的問題
+    url: https://github.com/waydefu/Airplane-cockpit/issues/new/choose
+    about: 這裡只放原始資料，網站的問題請到主要專案。

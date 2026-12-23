@@ -13,7 +13,8 @@ sums(){ if command -v sha256sum >/dev/null; then sha256sum "$@"; else shasum -a 
 # Files outside the folders with originals: only these.
 while IFS= read -r f; do
   case "$f" in
-    ./README.md|./verify.sh|./.gitattributes|./.github/workflows/check.yml|./LICENSES/*.txt) continue ;;
+    ./README.md|./AGENTS.md|./SECURITY.md|./verify.sh|./.gitattributes|./LICENSES/*.txt) continue ;;
+    ./.github/workflows/check.yml|./.github/ISSUE_TEMPLATE/*.yml|./docs/GITHUB-SETUP.md) continue ;;
   esac
   dir="$(dirname "$f")"
   while [[ "$dir" != . && ! -f "$dir/SHA256SUMS" ]]; do dir="$(dirname "$dir")"; done

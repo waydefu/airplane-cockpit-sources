@@ -63,3 +63,4 @@ node scripts/build-land.mjs --tools 含 node_modules 的目錄 --cache 暫存目
 - 新增來源：確定授權允許再散布；新資料夾放未修改的檔案、`NOTICE.txt` 與 `SHA256SUMS`；授權全文放進 `LICENSES/`；一個來源一筆提交。
 - 單檔不超過 95 MB，全部不超過 600 MB，不用 Git LFS。
 - 不放個人資料、信箱、電話、私人連結或本機路徑。
+- 檔案或授權有問題請開 issue；個人資料、金鑰或惡意檔案請照 [SECURITY.md](SECURITY.md) 私下回報。

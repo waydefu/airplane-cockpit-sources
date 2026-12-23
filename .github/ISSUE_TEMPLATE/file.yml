@@ -1,0 +1,33 @@
+name: 檔案或授權有問題
+description: 檔案壞掉、來源或署名寫錯、授權有疑慮、要求移除
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        個人資料、金鑰或惡意檔案請照 SECURITY.md 私下回報，不要寫在這裡。
+  - type: input
+    id: path
+    attributes:
+      label: 檔案路徑與 commit
+      description: 例如資料夾名稱、檔名；不確定 commit 就寫看到的日期。
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 哪一種問題
+      options:
+        - 檔案壞掉或雜湊不符
+        - 來源或署名寫錯
+        - 授權有疑慮
+        - 我是權利人，要求移除
+    validations:
+      required: true
+  - type: textarea
+    id: detail
+    attributes:
+      label: 說明與依據
+      description: 附公開的網址或授權條文。
+    validations:
+      required: true
