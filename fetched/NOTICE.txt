@@ -1,0 +1,28 @@
+建置時自動下載的資料：只有網址與校驗值
+Data that the build fetches by itself: addresses and checksums only
+
+None of the data named here is in this repository. The lists are facts written down by the Airplane-cockpit project,
+GPL-2.0-only like the rest of its own text (LICENSES/GPL-2.0-only.txt). The data keep their own licences:
+
+worldcover.tsv     312 parts of 27 files, 407,060,426 bytes. Land classes 2021 and yearly Sentinel-2 pictures 2020 and 2021.
+                   CC BY 4.0, https://esa-worldcover.org/en/data-access
+                   © ESA WorldCover project 2020, 2021 / Contains modified Copernicus Sentinel data (2020, 2021) processed by
+                   ESA WorldCover consortium. https://doi.org/10.5281/zenodo.5571936 https://doi.org/10.5281/zenodo.7254221
+                   Used by scripts/build-land.mjs, not in the main branch of the main repository yet (2026-12-23).
+
+terrain-tiles.tsv  580 tiles, 31,926,452 bytes. Terrain Tiles by Mapzen/Tilezen on AWS Open Data; the server names only SRTM,
+                   GMTED2010 and ETOPO1 as sources of these tiles, all public domain.
+                   https://registry.opendata.aws/terrain-tiles/
+                   https://github.com/tilezen/joerd/blob/master/docs/attribution.md
+                   SRTM (NASA/NGA/USGS) and GMTED2010 terrain data courtesy of the U.S. Geological Survey. ETOPO1: U.S.
+                   National Oceanic and Atmospheric Administration, https://doi.org/10.7289/V5C8276M
+                   Used by scripts/build-land.mjs as above. The 41 tiles of the mountain panorama that is on the website
+                   today (scripts/build-terrain.mjs) are among them, with the same contents.
+
+voices.tsv         6 voices for Piper, 12 files, 481,957,521 bytes, revision 97f2183611472245675bc257b5849a85ad0e853e of
+                   https://huggingface.co/rhasspy/piper-voices . Recordings in the public domain (LibriVox, LJ Speech) or
+                   CC0 (OHF-Voice), as each MODEL_CARD says. Used by scripts/build-atc.mjs and scripts/build-chatter.mjs.
+
+Written down on 2026-12-23 from the copies that the builds had fetched on 2026-12-22. Lines that begin with # explain the
+columns, which are separated by tabs. The main repository does not compare with worldcover.tsv and terrain-tiles.tsv yet;
+for the voices it checks the MD5 of the models.
